@@ -1,0 +1,1 @@
+mongodb+srv://<db_username>:l70Fi8UnDwqyDvzz@cluster0.qyxs8vm.mongodb.net/?appName=Cluster0
